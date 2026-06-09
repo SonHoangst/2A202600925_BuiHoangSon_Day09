@@ -1,0 +1,26 @@
+{
+  "route": {
+    "status": "clarification_needed",
+    "needs_policy": false,
+    "needs_data": false,
+    "clarification_question": "Bạn có thể cung cấp mã đơn hàng của bạn không?"
+  },
+  "policy_result": {},
+  "data_result": {},
+  "final_answer": "Status: clarification_needed\nQuestion: Bạn có thể cung cấp mã đơn hàng của bạn không?",
+  "trace": [
+    {
+      "node": "supervisor",
+      "output": {
+        "status": "clarification_needed",
+        "needs_policy": false,
+        "needs_data": false,
+        "clarification_question": "Bạn có thể cung cấp mã đơn hàng của bạn không?"
+      }
+    },
+    {
+      "node": "worker_3_response",
+      "output": "Status: clarification_needed\nQuestion: Bạn có thể cung cấp mã đơn hàng của bạn không?"
+    }
+  ]
+}

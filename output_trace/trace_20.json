@@ -1,0 +1,119 @@
+{
+  "route": {
+    "status": "ok",
+    "needs_policy": true,
+    "needs_data": true,
+    "clarification_question": null
+  },
+  "policy_result": {
+    "status": "ok",
+    "summary": "Theo chính sách (mục 6.4), số lượng voucher tối đa mà một khách hàng có thể sử dụng trong một tháng được xác định dựa trên hạng thành viên. Các hạng và hạn mức cụ thể: Standard: 6 voucher/tháng, Silver: 8, Gold: 10, Platinum: 12, VIP: 15. Mỗi khách hàng có trường dữ liệu max_voucher_per_month phản ánh hạn mức này. Vì câu hỏi đề cập đến khách hàng C001 nhưng không có thông tin về hạng của khách hàng này trong các policy được truy xuất, nên không thể xác định chính xác số lượng tối đa cho C001. Tuy nhiên, nếu biết hạng của C001, có thể tra cứu hạn mức tương ứng.",
+    "facts": [
+      "Hạng Standard có tối đa 6 voucher/tháng.",
+      "Hạng Silver có tối đa 8 voucher/tháng.",
+      "Hạng Gold có tối đa 10 voucher/tháng.",
+      "Hạng Platinum có tối đa 12 voucher/tháng.",
+      "Hạng VIP có tối đa 15 voucher/tháng.",
+      "Trường max_voucher_per_month trong dữ liệu khách hàng phản ánh hạn mức voucher theo hạng."
+    ],
+    "citations": [
+      "Citation: 6. Chính sách voucher và khuyến mãi > 6.4. Giới hạn voucher theo hạng khách hàng"
+    ]
+  },
+  "data_result": {
+    "status": "ok",
+    "summary": "Khách hàng C001 (Nguyen Thu Anh) có giới hạn tối đa 10 voucher mỗi tháng. Hiện tại đã sử dụng 4 voucher trong tháng này, còn 6 voucher có thể dùng thêm.",
+    "facts": [
+      "Customer ID: C001",
+      "Tên: Nguyen Thu Anh",
+      "Hạng thành viên: Gold",
+      "Số voucher tối đa mỗi tháng: 10",
+      "Số voucher đã dùng trong tháng này: 4",
+      "Số voucher còn lại trong tháng: 6"
+    ],
+    "missing_fields": [],
+    "not_found_entities": []
+  },
+  "final_answer": "Khách hàng C001 (Nguyen Thu Anh) có hạng thành viên **Gold**. Theo chính sách giới hạn voucher theo hạng, khách hàng hạng Gold được tối đa **10 voucher** mỗi tháng. Hiện tại trong tháng này, khách hàng đã sử dụng 4 voucher, do đó còn **6 voucher** có thể dùng thêm.\n\n**Evidence:**\n- **Policy:** Mục 6.4 – Giới hạn voucher theo hạng khách hàng quy định hạng Gold tối đa 10 voucher/tháng.\n- **Order/Customer data:** Thông tin khách hàng C001 (Gold) có trường `max_voucher_per_month = 10`; đã dùng 4 voucher trong tháng, còn 6 voucher có thể sử dụng.",
+  "trace": [
+    {
+      "node": "supervisor",
+      "output": {
+        "status": "ok",
+        "needs_policy": true,
+        "needs_data": true,
+        "clarification_question": null
+      }
+    },
+    {
+      "node": "worker_1_policy",
+      "search_hits": [
+        {
+          "citation": "6. Chính sách voucher và khuyến mãi > 6.4. Giới hạn voucher theo hạng khách hàng",
+          "content": "## 6. Chính sách voucher và khuyến mãi\n### 6.4. Giới hạn voucher theo hạng khách hàng\nĐể tạo dữ liệu đủ thực tế cho lab, nền tảng giả lập áp dụng hạn mức voucher mỗi tháng theo hạng thành viên:\n\n| Hạng khách hàng | Số voucher tối đa / tháng |\n| --- | ---: |\n| Standard | 6 |\n| Silver | 8 |\n| Gold | 10 |\n| Platinum | 12 |\n| VIP | 15 |\n\nTrong dữ liệu khách hàng, trường `max_voucher_per_month` sẽ phản ánh hạn mức này.",
+          "distance": 0.4136819541454315
+        },
+        {
+          "citation": "6. Chính sách voucher và khuyến mãi > 6.3. Quy tắc cộng dồn voucher",
+          "content": "## 6. Chính sách voucher và khuyến mãi\n### 6.3. Quy tắc cộng dồn voucher\nTrong mock policy này, một đơn hàng có thể dùng tối đa:\n\n- 01 voucher nền tảng\n- 01 voucher shop\n- 01 voucher vận chuyển\n\nKhông phải mọi tổ hợp đều hợp lệ. Hệ thống sẽ tự tính theo quy tắc:\n\n1. áp dụng ưu đãi của shop trước\n2. áp dụng voucher nền tảng tiếp theo\n3. cuối cùng mới tính ưu đãi vận chuyển",
+          "distance": 0.5161305665969849
+        },
+        {
+          "citation": "6. Chính sách voucher và khuyến mãi > 6.6. Voucher sau trả hàng / hoàn tiền",
+          "content": "## 6. Chính sách voucher và khuyến mãi\n### 6.6. Voucher sau trả hàng / hoàn tiền\nNếu yêu cầu trả hàng / hoàn tiền được chấp nhận:\n\n- voucher đã dùng có thể được hoàn lại, cấp lại, hoặc không hoàn lại tùy điều kiện chiến dịch\n- mã bù có thể được cấp riêng thay vì hoàn đúng voucher cũ\n- một số voucher chỉ được hoàn khi hoàn tiền toàn phần",
+          "distance": 0.5212370753288269
+        }
+      ],
+      "output": {
+        "status": "ok",
+        "summary": "Theo chính sách (mục 6.4), số lượng voucher tối đa mà một khách hàng có thể sử dụng trong một tháng được xác định dựa trên hạng thành viên. Các hạng và hạn mức cụ thể: Standard: 6 voucher/tháng, Silver: 8, Gold: 10, Platinum: 12, VIP: 15. Mỗi khách hàng có trường dữ liệu max_voucher_per_month phản ánh hạn mức này. Vì câu hỏi đề cập đến khách hàng C001 nhưng không có thông tin về hạng của khách hàng này trong các policy được truy xuất, nên không thể xác định chính xác số lượng tối đa cho C001. Tuy nhiên, nếu biết hạng của C001, có thể tra cứu hạn mức tương ứng.",
+        "facts": [
+          "Hạng Standard có tối đa 6 voucher/tháng.",
+          "Hạng Silver có tối đa 8 voucher/tháng.",
+          "Hạng Gold có tối đa 10 voucher/tháng.",
+          "Hạng Platinum có tối đa 12 voucher/tháng.",
+          "Hạng VIP có tối đa 15 voucher/tháng.",
+          "Trường max_voucher_per_month trong dữ liệu khách hàng phản ánh hạn mức voucher theo hạng."
+        ],
+        "citations": [
+          "Citation: 6. Chính sách voucher và khuyến mãi > 6.4. Giới hạn voucher theo hạng khách hàng"
+        ]
+      }
+    },
+    {
+      "node": "worker_2_data",
+      "tool_calls": [
+        {
+          "tool": "get_customer_by_id",
+          "args": {
+            "customer_id": "C001"
+          }
+        },
+        {
+          "tool": "get_vouchers_by_customer_id",
+          "args": {
+            "customer_id": "C001"
+          }
+        }
+      ],
+      "output": {
+        "status": "ok",
+        "summary": "Khách hàng C001 (Nguyen Thu Anh) có giới hạn tối đa 10 voucher mỗi tháng. Hiện tại đã sử dụng 4 voucher trong tháng này, còn 6 voucher có thể dùng thêm.",
+        "facts": [
+          "Customer ID: C001",
+          "Tên: Nguyen Thu Anh",
+          "Hạng thành viên: Gold",
+          "Số voucher tối đa mỗi tháng: 10",
+          "Số voucher đã dùng trong tháng này: 4",
+          "Số voucher còn lại trong tháng: 6"
+        ],
+        "missing_fields": [],
+        "not_found_entities": []
+      }
+    },
+    {
+      "node": "worker_3_response",
+      "output": "Khách hàng C001 (Nguyen Thu Anh) có hạng thành viên **Gold**. Theo chính sách giới hạn voucher theo hạng, khách hàng hạng Gold được tối đa **10 voucher** mỗi tháng. Hiện tại trong tháng này, khách hàng đã sử dụng 4 voucher, do đó còn **6 voucher** có thể dùng thêm.\n\n**Evidence:**\n- **Policy:** Mục 6.4 – Giới hạn voucher theo hạng khách hàng quy định hạng Gold tối đa 10 voucher/tháng.\n- **Order/Customer data:** Thông tin khách hàng C001 (Gold) có trường `max_voucher_per_month = 10`; đã dùng 4 voucher trong tháng, còn 6 voucher có thể sử dụng."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "route": {
+    "status": "ok",
+    "needs_policy": false,
+    "needs_data": true,
+    "clarification_question": null
+  },
+  "policy_result": {},
+  "data_result": {
+    "status": "ok",
+    "summary": "Khách hàng C001 (Nguyễn Thu Anh) – hạng Gold, tài khoản active. Hiện có 1 voucher còn hiệu lực: mã C001-BDAY-0626 (Voucher sinh nhật, giảm 50.000₫, đơn tối thiểu 399.000₫, hạn dùng đến 30/06/2026, còn 1 lần sử dụng).",
+    "facts": [
+      "Khách hàng C001: Nguyễn Thu Anh, giới tính nữ, hạng Gold, tài khoản active.",
+      "Đã dùng 4 voucher trong tháng này, còn hạn mức 6 voucher.",
+      "Voucher còn dùng được duy nhất: C001-BDAY-0626 (loại platform, giảm 50.000₫, đơn tối thiểu 399.000₫, hiệu lực 01/06/2026 – 30/06/2026, còn 1 lần sử dụng, có thể stack với shop và shipping)."
+    ],
+    "missing_fields": [],
+    "not_found_entities": []
+  },
+  "final_answer": "Answer: Khách hàng C001 (Nguyễn Thu Anh, hạng Gold, tài khoản active) hiện còn 1 voucher còn hiệu lực và có thể sử dụng được: mã **C001‑BDAY‑0626** (Voucher sinh nhật, giảm 50.000₫, đơn tối thiểu 399.000₫, hiệu lực từ 01/06/2026 đến 30/06/2026, còn 1 lần sử dụng, có thể stack với shop và shipping). Các voucher khác đã hết hạn hoặc đã dùng hết lượt, không còn mã nào khác dùng được vào thời điểm này.\n\nEvidence:\n- Policy: Không có dữ liệu chính sách liên quan.\n- Order data:\n  - Khách hàng C001: Nguyễn Thu Anh, giới tính nữ, hạng Gold, tài khoản active.\n  - Đã dùng 4 voucher trong tháng này, còn hạn mức 6 voucher.\n  - Voucher còn dùng được duy nhất: C001‑BDAY‑0626 (loại platform, giảm 50.000₫, đơn tối thiểu 399.000₫, hiệu lực 01/06/2026 – 30/06/2026, còn 1 lần sử dụng, có thể stack với shop và shipping).",
+  "trace": [
+    {
+      "node": "supervisor",
+      "output": {
+        "status": "ok",
+        "needs_policy": false,
+        "needs_data": true,
+        "clarification_question": null
+      }
+    },
+    {
+      "node": "worker_2_data",
+      "tool_calls": [
+        {
+          "tool": "get_customer_by_id",
+          "args": {
+            "customer_id": "C001"
+          }
+        },
+        {
+          "tool": "get_vouchers_by_customer_id",
+          "args": {
+            "customer_id": "C001",
+            "only_active": true
+          }
+        },
+        {
+          "tool": "get_orders_by_customer_id",
+          "args": {
+            "customer_id": "C001",
+            "limit": 5
+          }
+        }
+      ],
+      "output": {
+        "status": "ok",
+        "summary": "Khách hàng C001 (Nguyễn Thu Anh) – hạng Gold, tài khoản active. Hiện có 1 voucher còn hiệu lực: mã C001-BDAY-0626 (Voucher sinh nhật, giảm 50.000₫, đơn tối thiểu 399.000₫, hạn dùng đến 30/06/2026, còn 1 lần sử dụng).",
+        "facts": [
+          "Khách hàng C001: Nguyễn Thu Anh, giới tính nữ, hạng Gold, tài khoản active.",
+          "Đã dùng 4 voucher trong tháng này, còn hạn mức 6 voucher.",
+          "Voucher còn dùng được duy nhất: C001-BDAY-0626 (loại platform, giảm 50.000₫, đơn tối thiểu 399.000₫, hiệu lực 01/06/2026 – 30/06/2026, còn 1 lần sử dụng, có thể stack với shop và shipping)."
+        ],
+        "missing_fields": [],
+        "not_found_entities": []
+      }
+    },
+    {
+      "node": "worker_3_response",
+      "output": "Answer: Khách hàng C001 (Nguyễn Thu Anh, hạng Gold, tài khoản active) hiện còn 1 voucher còn hiệu lực và có thể sử dụng được: mã **C001‑BDAY‑0626** (Voucher sinh nhật, giảm 50.000₫, đơn tối thiểu 399.000₫, hiệu lực từ 01/06/2026 đến 30/06/2026, còn 1 lần sử dụng, có thể stack với shop và shipping). Các voucher khác đã hết hạn hoặc đã dùng hết lượt, không còn mã nào khác dùng được vào thời điểm này.\n\nEvidence:\n- Policy: Không có dữ liệu chính sách liên quan.\n- Order data:\n  - Khách hàng C001: Nguyễn Thu Anh, giới tính nữ, hạng Gold, tài khoản active.\n  - Đã dùng 4 voucher trong tháng này, còn hạn mức 6 voucher.\n  - Voucher còn dùng được duy nhất: C001‑BDAY‑0626 (loại platform, giảm 50.000₫, đơn tối thiểu 399.000₫, hiệu lực 01/06/2026 – 30/06/2026, còn 1 lần sử dụng, có thể stack với shop và shipping)."
+    }
+  ]
+}

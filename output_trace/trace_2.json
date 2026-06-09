@@ -1,0 +1,71 @@
+{
+  "route": {
+    "status": "ok",
+    "needs_policy": true,
+    "needs_data": false,
+    "clarification_question": null
+  },
+  "policy_result": {
+    "status": "ok",
+    "summary": "Khách hàng được phép kiểm tra ngoại quan gói hàng trước khi xác nhận nhận. Họ cũng được khuyến nghị kiểm tra tình trạng thùng hàng, quay video với sản phẩm giá trị cao, và báo ngay trên ứng dụng nếu phát hiện vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm. Tuy nhiên, việc dùng thử sâu, lắp đặt, kích hoạt hoặc sử dụng lâu dài không nằm trong phạm vi kiểm hàng tại chỗ theo chính sách mô phỏng.",
+    "facts": [
+      "Khách được phép kiểm tra ngoại quan gói hàng trước khi xác nhận nhận.",
+      "Khách được khuyến nghị kiểm tra tình trạng thùng hàng, quay video với sản phẩm giá trị cao, và báo ngay nếu có vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm.",
+      "Việc dùng thử sâu, lắp đặt, kích hoạt không thuộc phạm vi kiểm hàng tại chỗ."
+    ],
+    "citations": [
+      "Khách hàng được khuyến nghị: kiểm tra tình trạng thùng hàng khi nhận, quay video mở kiện đối với sản phẩm giá trị cao, báo ngay trên ứng dụng nếu phát hiện vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm.",
+      "Trong phạm vi nghiệp vụ mô phỏng cho lab: khách được phép kiểm tra ngoại quan gói hàng trước khi xác nhận nhận. việc dùng thử sâu, lắp đặt, kích hoạt hoặc sử dụng lâu dài không thuộc phạm vi 'kiểm hàng tại chỗ'."
+    ]
+  },
+  "data_result": {},
+  "final_answer": "Answer: Dựa trên chính sách, khách hàng được phép kiểm tra ngoại quan gói hàng trước khi xác nhận nhận hàng. Khách được khuyến nghị kiểm tra tình trạng thùng hàng, quay video mở kiện đối với sản phẩm giá trị cao, và báo ngay trên ứng dụng nếu phát hiện vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm. Tuy nhiên, việc dùng thử sâu, lắp đặt, kích hoạt hoặc sử dụng lâu dài không thuộc phạm vi “kiểm hàng tại chỗ” theo chính sách mô phỏng.\n\nEvidence:\n- Policy: Khách được phép kiểm tra ngoại quan gói hàng trước khi xác nhận nhận. Khuyến nghị kiểm tra tình trạng thùng hàng, quay video với sản phẩm giá trị cao, báo ngay nếu có vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm. Việc dùng thử sâu, lắp đặt, kích hoạt không thuộc phạm vi kiểm hàng tại chỗ. (Citations: “Khách hàng được khuyến nghị: kiểm tra tình trạng thùng hàng khi nhận, quay video mở kiện đối với sản phẩm giá trị cao, báo ngay trên ứng dụng nếu phát hiện vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm.”; “Trong phạm vi nghiệp vụ mô phỏng cho lab: khách được phép kiểm tra ngoại quan gói hàng trước khi xác nhận nhận. việc dùng thử sâu, lắp đặt, kích hoạt hoặc sử dụng lâu dài không thuộc phạm vi 'kiểm hàng tại chỗ'.”)\n- Order data: Không có yêu cầu dữ liệu đơn hàng cụ thể cho câu hỏi này.",
+  "trace": [
+    {
+      "node": "supervisor",
+      "output": {
+        "status": "ok",
+        "needs_policy": true,
+        "needs_data": false,
+        "clarification_question": null
+      }
+    },
+    {
+      "node": "worker_1_policy",
+      "search_hits": [
+        {
+          "citation": "4. Chính sách giao hàng > 4.5. Tách đơn và giao nhiều kiện",
+          "content": "## 4. Chính sách giao hàng\n### 4.5. Tách đơn và giao nhiều kiện\nMột đơn hàng có thể được tách thành nhiều kiện trong các trường hợp:\n\n- đơn có sản phẩm từ nhiều nhà bán khác nhau\n- các mặt hàng nằm ở nhiều kho\n- một phần hàng sẵn kho, phần còn lại cần xử lý riêng\n\nKhi đó:\n\n- mỗi kiện có thể có mã vận đơn riêng\n- thời gian giao của từng kiện có thể khác nhau\n- việc hoàn trả cũng có thể phát sinh theo từng kiện hoặc từng sản phẩm",
+          "distance": 0.4477606415748596
+        },
+        {
+          "citation": "4. Chính sách giao hàng > 4.6. Kiểm hàng khi nhận",
+          "content": "## 4. Chính sách giao hàng\n### 4.6. Kiểm hàng khi nhận\nKhách hàng được khuyến nghị:\n\n- kiểm tra tình trạng thùng hàng khi nhận\n- quay video mở kiện đối với sản phẩm giá trị cao\n- báo ngay trên ứng dụng nếu phát hiện vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm\n\nTrong phạm vi nghiệp vụ mô phỏng cho lab:\n\n- khách được phép kiểm tra ngoại quan gói hàng trước khi xác nhận nhận\n- việc dùng thử sâu, lắp đặt, kích hoạt hoặc sử dụng lâu dài không thuộc phạm vi \"kiểm hàng tại chỗ\"",
+          "distance": 0.4691668152809143
+        },
+        {
+          "citation": "7. Hỗ trợ khách hàng và khiếu nại > 7.2. Thông tin cần cung cấp khi yêu cầu hỗ trợ",
+          "content": "## 7. Hỗ trợ khách hàng và khiếu nại\n### 7.2. Thông tin cần cung cấp khi yêu cầu hỗ trợ\nĐể hệ thống hoặc agent trả lời chính xác hơn, khách nên cung cấp:\n\n- mã đơn hàng\n- mã khách hàng hoặc số điện thoại đã đăng ký\n- sản phẩm cần hỗ trợ\n- nội dung vấn đề\n- ảnh hoặc video nếu có",
+          "distance": 0.5796520113945007
+        }
+      ],
+      "output": {
+        "status": "ok",
+        "summary": "Khách hàng được phép kiểm tra ngoại quan gói hàng trước khi xác nhận nhận. Họ cũng được khuyến nghị kiểm tra tình trạng thùng hàng, quay video với sản phẩm giá trị cao, và báo ngay trên ứng dụng nếu phát hiện vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm. Tuy nhiên, việc dùng thử sâu, lắp đặt, kích hoạt hoặc sử dụng lâu dài không nằm trong phạm vi kiểm hàng tại chỗ theo chính sách mô phỏng.",
+        "facts": [
+          "Khách được phép kiểm tra ngoại quan gói hàng trước khi xác nhận nhận.",
+          "Khách được khuyến nghị kiểm tra tình trạng thùng hàng, quay video với sản phẩm giá trị cao, và báo ngay nếu có vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm.",
+          "Việc dùng thử sâu, lắp đặt, kích hoạt không thuộc phạm vi kiểm hàng tại chỗ."
+        ],
+        "citations": [
+          "Khách hàng được khuyến nghị: kiểm tra tình trạng thùng hàng khi nhận, quay video mở kiện đối với sản phẩm giá trị cao, báo ngay trên ứng dụng nếu phát hiện vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm.",
+          "Trong phạm vi nghiệp vụ mô phỏng cho lab: khách được phép kiểm tra ngoại quan gói hàng trước khi xác nhận nhận. việc dùng thử sâu, lắp đặt, kích hoạt hoặc sử dụng lâu dài không thuộc phạm vi 'kiểm hàng tại chỗ'."
+        ]
+      }
+    },
+    {
+      "node": "worker_3_response",
+      "output": "Answer: Dựa trên chính sách, khách hàng được phép kiểm tra ngoại quan gói hàng trước khi xác nhận nhận hàng. Khách được khuyến nghị kiểm tra tình trạng thùng hàng, quay video mở kiện đối với sản phẩm giá trị cao, và báo ngay trên ứng dụng nếu phát hiện vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm. Tuy nhiên, việc dùng thử sâu, lắp đặt, kích hoạt hoặc sử dụng lâu dài không thuộc phạm vi “kiểm hàng tại chỗ” theo chính sách mô phỏng.\n\nEvidence:\n- Policy: Khách được phép kiểm tra ngoại quan gói hàng trước khi xác nhận nhận. Khuyến nghị kiểm tra tình trạng thùng hàng, quay video với sản phẩm giá trị cao, báo ngay nếu có vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm. Việc dùng thử sâu, lắp đặt, kích hoạt không thuộc phạm vi kiểm hàng tại chỗ. (Citations: “Khách hàng được khuyến nghị: kiểm tra tình trạng thùng hàng khi nhận, quay video mở kiện đối với sản phẩm giá trị cao, báo ngay trên ứng dụng nếu phát hiện vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm.”; “Trong phạm vi nghiệp vụ mô phỏng cho lab: khách được phép kiểm tra ngoại quan gói hàng trước khi xác nhận nhận. việc dùng thử sâu, lắp đặt, kích hoạt hoặc sử dụng lâu dài không thuộc phạm vi 'kiểm hàng tại chỗ'.”)\n- Order data: Không có yêu cầu dữ liệu đơn hàng cụ thể cho câu hỏi này."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "route": {
+    "status": "clarification_needed",
+    "needs_policy": true,
+    "needs_data": true,
+    "clarification_question": "Vui lòng cung cấp mã voucher của bạn để tôi có thể kiểm tra tính hợp lệ."
+  },
+  "policy_result": {},
+  "data_result": {},
+  "final_answer": "Status: clarification_needed\nQuestion: Vui lòng cung cấp mã voucher của bạn để tôi có thể kiểm tra tính hợp lệ.",
+  "trace": [
+    {
+      "node": "supervisor",
+      "output": {
+        "status": "clarification_needed",
+        "needs_policy": true,
+        "needs_data": true,
+        "clarification_question": "Vui lòng cung cấp mã voucher của bạn để tôi có thể kiểm tra tính hợp lệ."
+      }
+    },
+    {
+      "node": "worker_3_response",
+      "output": "Status: clarification_needed\nQuestion: Vui lòng cung cấp mã voucher của bạn để tôi có thể kiểm tra tính hợp lệ."
+    }
+  ]
+}

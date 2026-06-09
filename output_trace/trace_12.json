@@ -1,0 +1,121 @@
+{
+  "route": {
+    "status": "ok",
+    "needs_policy": true,
+    "needs_data": true,
+    "clarification_question": null
+  },
+  "policy_result": {
+    "status": "ok",
+    "summary": "Theo chính sách đổi trả, thời hạn trả hàng khi khách đổi ý phụ thuộc vào trạng thái đơn hàng và ngành hàng. Đối với đơn hàng 2058, nếu đã được giao thành công (delivered/completed), thời hạn mặc định là 15 ngày đối với đa số ngành hàng thông thường, nhưng có thể ngắn hơn (3 ngày hoặc 24 giờ) nếu thuộc nhóm hàng đặc thù. Cần kiểm tra các trường ghi đè như `return_window_days`, `eligible_for_return_until` để biết thời hạn chính xác. Nếu đơn chưa giao, chưa thể bắt đầu quy trình trả hàng thông thường.",
+    "facts": [
+      "Đơn hàng phải ở trạng thái 'delivered' hoặc 'completed' để có thể bắt đầu quy trình trả hàng thông thường.",
+      "Thời hạn trả hàng mặc định là tối đa 15 ngày kể từ khi đơn cập nhật giao hàng thành công đối với đa số ngành hàng thông thường.",
+      "Đối với hàng tiêu dùng nhanh, mỹ phẩm dùng thử, thực phẩm hoặc sản phẩm có rủi ro vệ sinh cao, thời hạn tối đa là 3 ngày.",
+      "Đối với hàng tươi sống hoặc hàng có điều kiện bảo quản đặc biệt, thời hạn tối đa là 24 giờ.",
+      "Thời hạn cụ thể có thể được ghi đè bởi dữ liệu sản phẩm hoặc đơn hàng thông qua các trường 'return_window_days', 'returnable', 'eligible_for_return_until'.",
+      "Khách cần cung cấp bằng chứng như ảnh chụp kiện hàng, video mở kiện, ảnh sản phẩm lỗi, v.v. khi gửi yêu cầu trả hàng."
+    ],
+    "citations": [
+      "5. Chính sách đổi trả và hoàn tiền > 5.1. Điều kiện chung để gửi yêu cầu: Khách hàng có thể gửi yêu cầu trả hàng / hoàn tiền khi có căn cứ hợp lý và còn trong thời hạn hỗ trợ của hệ thống. Trong bộ mock policy này, thời hạn mặc định là: tối đa 15 ngày kể từ khi đơn cập nhật giao hàng thành công đối với đa số ngành hàng thông thường; tối đa 3 ngày đối với hàng tiêu dùng nhanh, mỹ phẩm dùng thử, thực phẩm hoặc sản phẩm có rủi ro vệ sinh cao; tối đa 24 giờ đối với hàng tươi sống hoặc hàng có điều kiện bảo quản đặc biệt. Thời hạn cụ thể có thể được ghi đè ở dữ liệu sản phẩm hoặc dữ liệu đơn hàng bằng các trường như: return_window_days, returnable, eligible_for_return_until.",
+      "5. Chính sách đổi trả và hoàn tiền > 5.4. Bằng chứng cần cung cấp: Khi gửi yêu cầu trả hàng / hoàn tiền, khách nên cung cấp đầy đủ: ảnh chụp kiện hàng còn nguyên tem vận chuyển; video mở kiện nếu có; ảnh chụp sản phẩm lỗi hoặc hư hỏng; ảnh chụp tem serial, mã vạch hoặc phụ kiện đi kèm; mô tả ngắn gọn vấn đề gặp phải. Nếu bằng chứng chưa đủ rõ: hệ thống có thể yêu cầu bổ sung; thời gian xử lý có thể bị kéo dài; yêu cầu có thể bị từ chối nếu không đủ căn cứ.",
+      "5. Chính sách đổi trả và hoàn tiền > 5.10. Quan hệ giữa trạng thái đơn hàng và quyền trả hàng: đơn chưa giao thành công thường chưa thể bắt đầu quy trình trả hàng thông thường; đơn đang in_transit có thể được hỗ trợ hủy hoặc từ chối nhận trong một số trường hợp, nhưng không xem là 'đã trả hàng'; đơn delivered mới là trạng thái thường dùng để tính cửa sổ đổi trả; đơn completed vẫn có thể còn trong hạn trả hàng nếu chưa vượt eligible_for_return_until."
+    ]
+  },
+  "data_result": {
+    "status": "ok",
+    "summary": "Đơn hàng 2058 của khách hàng Võ Thanh Quân (C014) đã được giao thành công vào ngày 01/06/2026. Thời gian hỗ trợ trả hàng là **15 ngày** kể từ ngày giao hàng, hạn cuối là ngày **16/06/2026**. Cả hai sản phẩm trong đơn đều có thể trả lại (returnable) và hiện tại đơn vẫn còn trong thời gian cho phép trả hàng.",
+    "facts": [
+      "Order ID: 2058, khách hàng: Võ Thanh Quân (C014).",
+      "Trạng thái đơn: delivered (đã giao) vào lúc 17:10 ngày 01/06/2026.",
+      "Thời hạn trả hàng (eligible_for_return_until): 16/06/2026.",
+      "Số ngày được trả: 15 ngày (return_window_days) cho mỗi sản phẩm.",
+      "Hiện tại đơn vẫn có thể trả (can_return_now: True), còn 2 sản phẩm có thể trả lại."
+    ],
+    "missing_fields": [],
+    "not_found_entities": []
+  },
+  "final_answer": "Answer: Đơn hàng 2058 của bạn (khách hàng Võ Thanh Quân) đã được giao thành công vào ngày 01/06/2026. Nếu bạn đổi ý, thời hạn trả hàng được áp dụng là **15 ngày** kể từ ngày giao hàng. Thời hạn cuối cùng để gửi yêu cầu trả hàng là **ngày 16/06/2026**. Hiện tại, cả hai sản phẩm trong đơn đều đủ điều kiện và vẫn còn thời gian để trả lại.\n\nEvidence:\n- Policy: Chính sách đổi trả quy định thời hạn mặc định cho đơn hàng đã giao thành công (delivered/completed) là tối đa 15 ngày đối với đa số ngành hàng, và thời hạn này có thể được ghi đè bởi dữ liệu đơn hàng cụ thể (Nguồn: 5.1). Đơn hàng 2058 đã ở trạng thái 'delivered' nên đủ điều kiện để bắt đầu quy trình trả hàng (Nguồn: 5.10).\n- Order data: Dữ liệu đơn hàng 2058 của Võ Thanh Quân (C014) xác nhận đơn đã giao ngày 01/06/2026. Thời hạn trả hàng được thiết lập riêng là 15 ngày (return_window_days), kết thúc vào ngày 16/06/2026 (eligible_for_return_until). Trạng thái hiện tại cho thấy đơn vẫn có thể trả hàng (can_return_now: True).",
+  "trace": [
+    {
+      "node": "supervisor",
+      "output": {
+        "status": "ok",
+        "needs_policy": true,
+        "needs_data": true,
+        "clarification_question": null
+      }
+    },
+    {
+      "node": "worker_1_policy",
+      "search_hits": [
+        {
+          "citation": "5. Chính sách đổi trả và hoàn tiền > 5.10. Quan hệ giữa trạng thái đơn hàng và quyền trả hàng",
+          "content": "## 5. Chính sách đổi trả và hoàn tiền\n### 5.10. Quan hệ giữa trạng thái đơn hàng và quyền trả hàng\nTrong dữ liệu lab, sinh viên nên hiểu rõ:\n\n- đơn chưa giao thành công thường **chưa thể** bắt đầu quy trình trả hàng thông thường\n- đơn đang `in_transit` có thể được hỗ trợ hủy hoặc từ chối nhận trong một số trường hợp, nhưng không xem là \"đã trả hàng\"\n- đơn `delivered` mới là trạng thái thường dùng để tính cửa sổ đổi trả\n- đơn `completed` vẫn có thể còn trong hạn trả hàng nếu chưa vượt `eligible_for_return_until`\n\nĐiều này rất quan trọng cho các câu hỏi như:\n\n- \"Đơn hàng 1971 có được hoàn trả không?\"",
+          "distance": 0.5175425410270691
+        },
+        {
+          "citation": "5. Chính sách đổi trả và hoàn tiền > 5.4. Bằng chứng cần cung cấp",
+          "content": "## 5. Chính sách đổi trả và hoàn tiền\n### 5.4. Bằng chứng cần cung cấp\nKhi gửi yêu cầu trả hàng / hoàn tiền, khách nên cung cấp đầy đủ:\n\n- ảnh chụp kiện hàng còn nguyên tem vận chuyển\n- video mở kiện nếu có\n- ảnh chụp sản phẩm lỗi hoặc hư hỏng\n- ảnh chụp tem serial, mã vạch hoặc phụ kiện đi kèm\n- mô tả ngắn gọn vấn đề gặp phải\n\nNếu bằng chứng chưa đủ rõ:\n\n- hệ thống có thể yêu cầu bổ sung\n- thời gian xử lý có thể bị kéo dài\n- yêu cầu có thể bị từ chối nếu không đủ căn cứ",
+          "distance": 0.5577822327613831
+        },
+        {
+          "citation": "5. Chính sách đổi trả và hoàn tiền > 5.1. Điều kiện chung để gửi yêu cầu",
+          "content": "## 5. Chính sách đổi trả và hoàn tiền\n### 5.1. Điều kiện chung để gửi yêu cầu\nKhách hàng có thể gửi yêu cầu trả hàng / hoàn tiền khi có căn cứ hợp lý và còn trong thời hạn hỗ trợ của hệ thống.\n\nTrong bộ mock policy này, thời hạn mặc định là:\n\n- tối đa **15 ngày kể từ khi đơn cập nhật giao hàng thành công** đối với đa số ngành hàng thông thường\n- tối đa **3 ngày** đối với hàng tiêu dùng nhanh, mỹ phẩm dùng thử, thực phẩm hoặc sản phẩm có rủi ro vệ sinh cao\n- tối đa **24 giờ** đối với hàng tươi sống hoặc hàng có điều kiện bảo quản đặc biệt\n\nThời hạn cụ thể có thể được ghi đè ở dữ liệu sản phẩm hoặc dữ liệu đơn hàng bằng các trường như:\n\n- `return_window_days`\n- `returnable`\n- `eligible_for_return_until`",
+          "distance": 0.56125408411026
+        }
+      ],
+      "output": {
+        "status": "ok",
+        "summary": "Theo chính sách đổi trả, thời hạn trả hàng khi khách đổi ý phụ thuộc vào trạng thái đơn hàng và ngành hàng. Đối với đơn hàng 2058, nếu đã được giao thành công (delivered/completed), thời hạn mặc định là 15 ngày đối với đa số ngành hàng thông thường, nhưng có thể ngắn hơn (3 ngày hoặc 24 giờ) nếu thuộc nhóm hàng đặc thù. Cần kiểm tra các trường ghi đè như `return_window_days`, `eligible_for_return_until` để biết thời hạn chính xác. Nếu đơn chưa giao, chưa thể bắt đầu quy trình trả hàng thông thường.",
+        "facts": [
+          "Đơn hàng phải ở trạng thái 'delivered' hoặc 'completed' để có thể bắt đầu quy trình trả hàng thông thường.",
+          "Thời hạn trả hàng mặc định là tối đa 15 ngày kể từ khi đơn cập nhật giao hàng thành công đối với đa số ngành hàng thông thường.",
+          "Đối với hàng tiêu dùng nhanh, mỹ phẩm dùng thử, thực phẩm hoặc sản phẩm có rủi ro vệ sinh cao, thời hạn tối đa là 3 ngày.",
+          "Đối với hàng tươi sống hoặc hàng có điều kiện bảo quản đặc biệt, thời hạn tối đa là 24 giờ.",
+          "Thời hạn cụ thể có thể được ghi đè bởi dữ liệu sản phẩm hoặc đơn hàng thông qua các trường 'return_window_days', 'returnable', 'eligible_for_return_until'.",
+          "Khách cần cung cấp bằng chứng như ảnh chụp kiện hàng, video mở kiện, ảnh sản phẩm lỗi, v.v. khi gửi yêu cầu trả hàng."
+        ],
+        "citations": [
+          "5. Chính sách đổi trả và hoàn tiền > 5.1. Điều kiện chung để gửi yêu cầu: Khách hàng có thể gửi yêu cầu trả hàng / hoàn tiền khi có căn cứ hợp lý và còn trong thời hạn hỗ trợ của hệ thống. Trong bộ mock policy này, thời hạn mặc định là: tối đa 15 ngày kể từ khi đơn cập nhật giao hàng thành công đối với đa số ngành hàng thông thường; tối đa 3 ngày đối với hàng tiêu dùng nhanh, mỹ phẩm dùng thử, thực phẩm hoặc sản phẩm có rủi ro vệ sinh cao; tối đa 24 giờ đối với hàng tươi sống hoặc hàng có điều kiện bảo quản đặc biệt. Thời hạn cụ thể có thể được ghi đè ở dữ liệu sản phẩm hoặc dữ liệu đơn hàng bằng các trường như: return_window_days, returnable, eligible_for_return_until.",
+          "5. Chính sách đổi trả và hoàn tiền > 5.4. Bằng chứng cần cung cấp: Khi gửi yêu cầu trả hàng / hoàn tiền, khách nên cung cấp đầy đủ: ảnh chụp kiện hàng còn nguyên tem vận chuyển; video mở kiện nếu có; ảnh chụp sản phẩm lỗi hoặc hư hỏng; ảnh chụp tem serial, mã vạch hoặc phụ kiện đi kèm; mô tả ngắn gọn vấn đề gặp phải. Nếu bằng chứng chưa đủ rõ: hệ thống có thể yêu cầu bổ sung; thời gian xử lý có thể bị kéo dài; yêu cầu có thể bị từ chối nếu không đủ căn cứ.",
+          "5. Chính sách đổi trả và hoàn tiền > 5.10. Quan hệ giữa trạng thái đơn hàng và quyền trả hàng: đơn chưa giao thành công thường chưa thể bắt đầu quy trình trả hàng thông thường; đơn đang in_transit có thể được hỗ trợ hủy hoặc từ chối nhận trong một số trường hợp, nhưng không xem là 'đã trả hàng'; đơn delivered mới là trạng thái thường dùng để tính cửa sổ đổi trả; đơn completed vẫn có thể còn trong hạn trả hàng nếu chưa vượt eligible_for_return_until."
+        ]
+      }
+    },
+    {
+      "node": "worker_2_data",
+      "tool_calls": [
+        {
+          "tool": "get_order_detail_by_order_id",
+          "args": {
+            "order_id": "2058"
+          }
+        },
+        {
+          "tool": "get_customer_by_id",
+          "args": {
+            "customer_id": "C014"
+          }
+        }
+      ],
+      "output": {
+        "status": "ok",
+        "summary": "Đơn hàng 2058 của khách hàng Võ Thanh Quân (C014) đã được giao thành công vào ngày 01/06/2026. Thời gian hỗ trợ trả hàng là **15 ngày** kể từ ngày giao hàng, hạn cuối là ngày **16/06/2026**. Cả hai sản phẩm trong đơn đều có thể trả lại (returnable) và hiện tại đơn vẫn còn trong thời gian cho phép trả hàng.",
+        "facts": [
+          "Order ID: 2058, khách hàng: Võ Thanh Quân (C014).",
+          "Trạng thái đơn: delivered (đã giao) vào lúc 17:10 ngày 01/06/2026.",
+          "Thời hạn trả hàng (eligible_for_return_until): 16/06/2026.",
+          "Số ngày được trả: 15 ngày (return_window_days) cho mỗi sản phẩm.",
+          "Hiện tại đơn vẫn có thể trả (can_return_now: True), còn 2 sản phẩm có thể trả lại."
+        ],
+        "missing_fields": [],
+        "not_found_entities": []
+      }
+    },
+    {
+      "node": "worker_3_response",
+      "output": "Answer: Đơn hàng 2058 của bạn (khách hàng Võ Thanh Quân) đã được giao thành công vào ngày 01/06/2026. Nếu bạn đổi ý, thời hạn trả hàng được áp dụng là **15 ngày** kể từ ngày giao hàng. Thời hạn cuối cùng để gửi yêu cầu trả hàng là **ngày 16/06/2026**. Hiện tại, cả hai sản phẩm trong đơn đều đủ điều kiện và vẫn còn thời gian để trả lại.\n\nEvidence:\n- Policy: Chính sách đổi trả quy định thời hạn mặc định cho đơn hàng đã giao thành công (delivered/completed) là tối đa 15 ngày đối với đa số ngành hàng, và thời hạn này có thể được ghi đè bởi dữ liệu đơn hàng cụ thể (Nguồn: 5.1). Đơn hàng 2058 đã ở trạng thái 'delivered' nên đủ điều kiện để bắt đầu quy trình trả hàng (Nguồn: 5.10).\n- Order data: Dữ liệu đơn hàng 2058 của Võ Thanh Quân (C014) xác nhận đơn đã giao ngày 01/06/2026. Thời hạn trả hàng được thiết lập riêng là 15 ngày (return_window_days), kết thúc vào ngày 16/06/2026 (eligible_for_return_until). Trạng thái hiện tại cho thấy đơn vẫn có thể trả hàng (can_return_now: True)."
+    }
+  ]
+}

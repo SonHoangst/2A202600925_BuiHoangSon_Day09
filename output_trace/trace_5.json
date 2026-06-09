@@ -1,0 +1,68 @@
+{
+  "route": {
+    "status": "ok",
+    "needs_policy": false,
+    "needs_data": true,
+    "clarification_question": null
+  },
+  "policy_result": {},
+  "data_result": {
+    "status": "ok",
+    "summary": "Đơn hàng 1971 chưa được giao. Trạng thái hiện tại là 'in_transit' (đang vận chuyển). Dự kiến giao vào ngày 2026-06-09. Đơn hàng đang ở trạm giao hàng cuối (Destination Delivery Station).",
+    "facts": [
+      "Đơn hàng 1971 thuộc về khách hàng Nguyen Thu Anh (C001).",
+      "Trạng thái đơn hàng: in_transit (đang vận chuyển).",
+      "Thời gian giao hàng dự kiến: 2026-06-09.",
+      "delivered_at chưa có giá trị (đơn hàng chưa được giao).",
+      "Vị trí hiện tại: Destination Delivery Station (trạm giao hàng cuối)."
+    ],
+    "missing_fields": [],
+    "not_found_entities": []
+  },
+  "final_answer": "Answer: Đơn hàng 1971 của bạn hiện đang trong quá trình vận chuyển (trạng thái in_transit) và đã đến trạm giao hàng cuối (Destination Delivery Station). Dự kiến đơn hàng sẽ được giao đến bạn vào ngày **2026-06-09**. Bạn vui lòng chú ý theo dõi để nhận hàng nhé!\n\nEvidence:\n- Policy: Không có thông tin chính sách liên quan.\n- Order data:\n  - Đơn hàng 1971 thuộc về khách hàng Nguyen Thu Anh (C001).\n  - Trạng thái đơn hàng: in_transit (đang vận chuyển).\n  - Thời gian giao hàng dự kiến: 2026-06-09.\n  - delivered_at chưa có giá trị (đơn hàng chưa được giao).\n  - Vị trí hiện tại: Destination Delivery Station (trạm giao hàng cuối).",
+  "trace": [
+    {
+      "node": "supervisor",
+      "output": {
+        "status": "ok",
+        "needs_policy": false,
+        "needs_data": true,
+        "clarification_question": null
+      }
+    },
+    {
+      "node": "worker_2_data",
+      "tool_calls": [
+        {
+          "tool": "get_order_detail_by_order_id",
+          "args": {
+            "order_id": "1971"
+          }
+        },
+        {
+          "tool": "get_customer_by_id",
+          "args": {
+            "customer_id": "C001"
+          }
+        }
+      ],
+      "output": {
+        "status": "ok",
+        "summary": "Đơn hàng 1971 chưa được giao. Trạng thái hiện tại là 'in_transit' (đang vận chuyển). Dự kiến giao vào ngày 2026-06-09. Đơn hàng đang ở trạm giao hàng cuối (Destination Delivery Station).",
+        "facts": [
+          "Đơn hàng 1971 thuộc về khách hàng Nguyen Thu Anh (C001).",
+          "Trạng thái đơn hàng: in_transit (đang vận chuyển).",
+          "Thời gian giao hàng dự kiến: 2026-06-09.",
+          "delivered_at chưa có giá trị (đơn hàng chưa được giao).",
+          "Vị trí hiện tại: Destination Delivery Station (trạm giao hàng cuối)."
+        ],
+        "missing_fields": [],
+        "not_found_entities": []
+      }
+    },
+    {
+      "node": "worker_3_response",
+      "output": "Answer: Đơn hàng 1971 của bạn hiện đang trong quá trình vận chuyển (trạng thái in_transit) và đã đến trạm giao hàng cuối (Destination Delivery Station). Dự kiến đơn hàng sẽ được giao đến bạn vào ngày **2026-06-09**. Bạn vui lòng chú ý theo dõi để nhận hàng nhé!\n\nEvidence:\n- Policy: Không có thông tin chính sách liên quan.\n- Order data:\n  - Đơn hàng 1971 thuộc về khách hàng Nguyen Thu Anh (C001).\n  - Trạng thái đơn hàng: in_transit (đang vận chuyển).\n  - Thời gian giao hàng dự kiến: 2026-06-09.\n  - delivered_at chưa có giá trị (đơn hàng chưa được giao).\n  - Vị trí hiện tại: Destination Delivery Station (trạm giao hàng cuối)."
+    }
+  ]
+}

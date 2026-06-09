@@ -1,0 +1,77 @@
+{
+  "route": {
+    "status": "ok",
+    "needs_policy": true,
+    "needs_data": false,
+    "clarification_question": null
+  },
+  "policy_result": {
+    "status": "ok",
+    "summary": "Chính sách hoàn trả hàng bao gồm quy định về yêu cầu trả hàng/hoàn tiền, kiểm tra hàng khi nhận và quy trình hoàn tiền. Khách hàng có thể yêu cầu trả hàng/hoàn tiền khi gặp các vấn đề như giao sai sản phẩm, thiếu hàng, hàng lỗi, hàng không đúng mô tả, nghi ngờ hàng giả, hoặc đổi ý trong phạm vi cho phép. Khi nhận hàng, khách hàng nên kiểm tra thùng hàng, quay video mở kiện với hàng giá trị cao, và báo ngay nếu có vấn đề. Tiền hoàn có thể được trả về ví nội bộ, tài khoản ngân hàng, thẻ thanh toán hoặc phương thức thanh toán gốc; thời gian nhận tiền phụ thuộc vào các yếu tố như cổng thanh toán, ngân hàng phát hành và xác minh chứng từ.",
+    "facts": [
+      "Yêu cầu trả hàng/hoàn tiền được khởi tạo khi hàng giao sai, thiếu, lỗi, không đúng mô tả, nghi ngờ hàng giả, hoặc khách đổi ý trong phạm vi cho phép.",
+      "Khách hàng được khuyến nghị kiểm tra thùng hàng khi nhận, quay video mở kiện với sản phẩm giá trị cao, và báo ngay nếu phát hiện vấn đề.",
+      "Việc kiểm hàng tại chỗ chỉ bao gồm ngoại quan gói hàng trước khi xác nhận nhận; dùng thử sâu, lắp đặt, kích hoạt hoặc sử dụng lâu dài không thuộc phạm vi này.",
+      "Tiền hoàn có thể được trả về ví nội bộ, tài khoản ngân hàng, thẻ thanh toán hoặc phương thức thanh toán gốc nếu hạ tầng hỗ trợ.",
+      "Thời gian nhận tiền thực tế phụ thuộc vào cổng thanh toán, ngân hàng phát hành, trạng thái đối soát và việc xác minh chứng từ của bộ phận vận hành."
+    ],
+    "citations": [
+      "5. Chính sách đổi trả và hoàn tiền > 5.9. Hoàn tiền",
+      "3. Thuật ngữ > 3.3. Yêu cầu trả hàng / hoàn tiền",
+      "4. Chính sách giao hàng > 4.6. Kiểm hàng khi nhận"
+    ]
+  },
+  "data_result": {},
+  "final_answer": "Answer: Chính sách hoàn trả hàng của chúng tôi được thiết kế để bảo vệ quyền lợi của khách hàng khi mua sắm. Cụ thể, bạn có thể yêu cầu trả hàng và hoàn tiền trong các trường hợp sau:\n\n- Sản phẩm giao sai, thiếu hàng, hàng bị lỗi, không đúng mô tả, nghi ngờ hàng giả.\n- Đổi ý trong phạm vi cho phép (nếu có quy định riêng cho từng loại sản phẩm).\n\nKhi nhận hàng, bạn nên kiểm tra kỹ thùng hàng, đặc biệt với sản phẩm giá trị cao nên quay video quá trình mở kiện. Nếu phát hiện vấn đề, hãy báo ngay cho bộ phận hỗ trợ. Lưu ý: việc kiểm tra chỉ dừng ở ngoại quan gói hàng trước khi xác nhận nhận; không bao gồm dùng thử, lắp đặt, kích hoạt hay sử dụng lâu dài.\n\nSau khi yêu cầu được chấp nhận, tiền hoàn sẽ được trả về ví nội bộ, tài khoản ngân hàng, thẻ thanh toán hoặc phương thức thanh toán gốc (nếu hạ tầng hỗ trợ). Thời gian nhận tiền thực tế phụ thuộc vào cổng thanh toán, ngân hàng phát hành, trạng thái đối soát và quá trình xác minh chứng từ của bộ phận vận hành.\n\nNếu bạn cần thêm chi tiết về từng điều kiện cụ thể hoặc có tình huống đặc biệt, vui lòng cung cấp thêm thông tin để chúng tôi hỗ trợ chính xác hơn.\n\nEvidence:\n- Policy: Chính sách hoàn trả hàng bao gồm các quy định về yêu cầu trả hàng/hoàn tiền (giao sai, thiếu, lỗi, không đúng mô tả, nghi ngờ hàng giả, đổi ý trong phạm vi cho phép), kiểm tra hàng khi nhận (kiểm tra ngoại quan, quay video mở kiện với hàng giá trị cao, báo ngay nếu có vấn đề), và quy trình hoàn tiền (về ví nội bộ, tài khoản ngân hàng, thẻ, phương thức gốc; thời gian phụ thuộc vào cổng thanh toán, ngân hàng, đối soát, xác minh chứng từ). (Trích từ các mục: 5. Chính sách đổi trả và hoàn tiền > 5.9. Hoàn tiền; 3. Thuật ngữ > 3.3. Yêu cầu trả hàng / hoàn tiền; 4. Chính sách giao hàng > 4.6. Kiểm hàng khi nhận)\n- Order data: Không có dữ liệu đơn hàng liên quan.",
+  "trace": [
+    {
+      "node": "supervisor",
+      "output": {
+        "status": "ok",
+        "needs_policy": true,
+        "needs_data": false,
+        "clarification_question": null
+      }
+    },
+    {
+      "node": "worker_1_policy",
+      "search_hits": [
+        {
+          "citation": "5. Chính sách đổi trả và hoàn tiền > 5.9. Hoàn tiền",
+          "content": "## 5. Chính sách đổi trả và hoàn tiền\n### 5.9. Hoàn tiền\nTiền hoàn có thể được trả về:\n\n- ví nội bộ của nền tảng\n- tài khoản ngân hàng\n- thẻ thanh toán\n- phương thức thanh toán gốc nếu hạ tầng thanh toán hỗ trợ\n\nThời gian nhận tiền thực tế có thể phụ thuộc:\n\n- cổng thanh toán\n- ngân hàng phát hành\n- trạng thái đối soát\n- việc xác minh chứng từ của bộ phận vận hành",
+          "distance": 0.650223433971405
+        },
+        {
+          "citation": "3. Thuật ngữ > 3.3. Yêu cầu trả hàng / hoàn tiền",
+          "content": "## 3. Thuật ngữ\n### 3.3. Yêu cầu trả hàng / hoàn tiền\nLà yêu cầu do khách hàng khởi tạo sau khi đơn hàng đã phát sinh vấn đề như:\n\n- giao sai sản phẩm\n- thiếu hàng\n- hàng lỗi, vỡ, hư hỏng\n- hàng không đúng mô tả\n- nghi ngờ hàng giả hoặc sai thương hiệu\n- đơn đã giao nhưng khách có nhu cầu đổi ý trong phạm vi cho phép",
+          "distance": 0.6720552444458008
+        },
+        {
+          "citation": "4. Chính sách giao hàng > 4.6. Kiểm hàng khi nhận",
+          "content": "## 4. Chính sách giao hàng\n### 4.6. Kiểm hàng khi nhận\nKhách hàng được khuyến nghị:\n\n- kiểm tra tình trạng thùng hàng khi nhận\n- quay video mở kiện đối với sản phẩm giá trị cao\n- báo ngay trên ứng dụng nếu phát hiện vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm\n\nTrong phạm vi nghiệp vụ mô phỏng cho lab:\n\n- khách được phép kiểm tra ngoại quan gói hàng trước khi xác nhận nhận\n- việc dùng thử sâu, lắp đặt, kích hoạt hoặc sử dụng lâu dài không thuộc phạm vi \"kiểm hàng tại chỗ\"",
+          "distance": 0.677648663520813
+        }
+      ],
+      "output": {
+        "status": "ok",
+        "summary": "Chính sách hoàn trả hàng bao gồm quy định về yêu cầu trả hàng/hoàn tiền, kiểm tra hàng khi nhận và quy trình hoàn tiền. Khách hàng có thể yêu cầu trả hàng/hoàn tiền khi gặp các vấn đề như giao sai sản phẩm, thiếu hàng, hàng lỗi, hàng không đúng mô tả, nghi ngờ hàng giả, hoặc đổi ý trong phạm vi cho phép. Khi nhận hàng, khách hàng nên kiểm tra thùng hàng, quay video mở kiện với hàng giá trị cao, và báo ngay nếu có vấn đề. Tiền hoàn có thể được trả về ví nội bộ, tài khoản ngân hàng, thẻ thanh toán hoặc phương thức thanh toán gốc; thời gian nhận tiền phụ thuộc vào các yếu tố như cổng thanh toán, ngân hàng phát hành và xác minh chứng từ.",
+        "facts": [
+          "Yêu cầu trả hàng/hoàn tiền được khởi tạo khi hàng giao sai, thiếu, lỗi, không đúng mô tả, nghi ngờ hàng giả, hoặc khách đổi ý trong phạm vi cho phép.",
+          "Khách hàng được khuyến nghị kiểm tra thùng hàng khi nhận, quay video mở kiện với sản phẩm giá trị cao, và báo ngay nếu phát hiện vấn đề.",
+          "Việc kiểm hàng tại chỗ chỉ bao gồm ngoại quan gói hàng trước khi xác nhận nhận; dùng thử sâu, lắp đặt, kích hoạt hoặc sử dụng lâu dài không thuộc phạm vi này.",
+          "Tiền hoàn có thể được trả về ví nội bộ, tài khoản ngân hàng, thẻ thanh toán hoặc phương thức thanh toán gốc nếu hạ tầng hỗ trợ.",
+          "Thời gian nhận tiền thực tế phụ thuộc vào cổng thanh toán, ngân hàng phát hành, trạng thái đối soát và việc xác minh chứng từ của bộ phận vận hành."
+        ],
+        "citations": [
+          "5. Chính sách đổi trả và hoàn tiền > 5.9. Hoàn tiền",
+          "3. Thuật ngữ > 3.3. Yêu cầu trả hàng / hoàn tiền",
+          "4. Chính sách giao hàng > 4.6. Kiểm hàng khi nhận"
+        ]
+      }
+    },
+    {
+      "node": "worker_3_response",
+      "output": "Answer: Chính sách hoàn trả hàng của chúng tôi được thiết kế để bảo vệ quyền lợi của khách hàng khi mua sắm. Cụ thể, bạn có thể yêu cầu trả hàng và hoàn tiền trong các trường hợp sau:\n\n- Sản phẩm giao sai, thiếu hàng, hàng bị lỗi, không đúng mô tả, nghi ngờ hàng giả.\n- Đổi ý trong phạm vi cho phép (nếu có quy định riêng cho từng loại sản phẩm).\n\nKhi nhận hàng, bạn nên kiểm tra kỹ thùng hàng, đặc biệt với sản phẩm giá trị cao nên quay video quá trình mở kiện. Nếu phát hiện vấn đề, hãy báo ngay cho bộ phận hỗ trợ. Lưu ý: việc kiểm tra chỉ dừng ở ngoại quan gói hàng trước khi xác nhận nhận; không bao gồm dùng thử, lắp đặt, kích hoạt hay sử dụng lâu dài.\n\nSau khi yêu cầu được chấp nhận, tiền hoàn sẽ được trả về ví nội bộ, tài khoản ngân hàng, thẻ thanh toán hoặc phương thức thanh toán gốc (nếu hạ tầng hỗ trợ). Thời gian nhận tiền thực tế phụ thuộc vào cổng thanh toán, ngân hàng phát hành, trạng thái đối soát và quá trình xác minh chứng từ của bộ phận vận hành.\n\nNếu bạn cần thêm chi tiết về từng điều kiện cụ thể hoặc có tình huống đặc biệt, vui lòng cung cấp thêm thông tin để chúng tôi hỗ trợ chính xác hơn.\n\nEvidence:\n- Policy: Chính sách hoàn trả hàng bao gồm các quy định về yêu cầu trả hàng/hoàn tiền (giao sai, thiếu, lỗi, không đúng mô tả, nghi ngờ hàng giả, đổi ý trong phạm vi cho phép), kiểm tra hàng khi nhận (kiểm tra ngoại quan, quay video mở kiện với hàng giá trị cao, báo ngay nếu có vấn đề), và quy trình hoàn tiền (về ví nội bộ, tài khoản ngân hàng, thẻ, phương thức gốc; thời gian phụ thuộc vào cổng thanh toán, ngân hàng, đối soát, xác minh chứng từ). (Trích từ các mục: 5. Chính sách đổi trả và hoàn tiền > 5.9. Hoàn tiền; 3. Thuật ngữ > 3.3. Yêu cầu trả hàng / hoàn tiền; 4. Chính sách giao hàng > 4.6. Kiểm hàng khi nhận)\n- Order data: Không có dữ liệu đơn hàng liên quan."
+    }
+  ]
+}

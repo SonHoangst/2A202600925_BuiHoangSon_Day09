@@ -1,0 +1,72 @@
+{
+  "route": {
+    "status": "ok",
+    "needs_policy": false,
+    "needs_data": true,
+    "clarification_question": null
+  },
+  "policy_result": {},
+  "data_result": {
+    "status": "ok",
+    "summary": "Đơn hàng 2058 hiện đang ở trạng thái 'delivered' (đã giao hàng thành công). Đơn hàng thuộc về khách hàng Võ Thanh Quân (C014), được đặt ngày 29/05/2026, đã thanh toán bằng thẻ tín dụng, hình thức vận chuyển standard qua Giao Hàng Nhanh. Đơn đã giao thành công vào ngày 01/06/2026 và vẫn còn trong thời gian hỗ trợ trả hàng (đến 16/06/2026).",
+    "facts": [
+      "Order ID: 2058",
+      "Trạng thái đơn hàng: delivered (đã giao)",
+      "Khách hàng: Võ Thanh Quân (C014)",
+      "Ngày tạo đơn: 2026-05-29T09:20",
+      "Ngày giao hàng: 2026-06-01T17:10",
+      "Phương thức thanh toán: credit_card - đã thanh toán",
+      "Đơn vị vận chuyển: Giao Hàng Nhanh, tracking VN2058450091",
+      "Tổng tiền hàng: 1,465,000₫, phí ship: 32,000₫, giảm giá: 150,000₫, tổng thanh toán: 1,347,000₫",
+      "Đơn hàng có 2 kiện (split order), 2 sản phẩm (Tai nghe AirBeat S5 và Sạc nhanh NovaCharge 65W)",
+      "Có thể trả hàng: Có (còn hạn đến 16/06/2026)"
+    ],
+    "missing_fields": [],
+    "not_found_entities": []
+  },
+  "final_answer": "Answer: Đơn hàng 2058 hiện đang ở trạng thái **đã giao hàng thành công (delivered)**. Đơn hàng đã được giao đến khách hàng Võ Thanh Quân vào ngày 01/06/2026 và vẫn còn trong thời gian hỗ trợ trả hàng (đến 16/06/2026).\n\nEvidence:\n- Order data: Đơn hàng 2058 có trạng thái \"delivered\" (đã giao). Khách hàng: Võ Thanh Quân (C014). Ngày tạo đơn: 29/05/2026. Ngày giao hàng: 01/06/2026. Phương thức thanh toán: credit_card – đã thanh toán. Đơn vị vận chuyển: Giao Hàng Nhanh (tracking VN2058450091). Tổng thanh toán: 1,347,000₫. Sản phẩm: Tai nghe AirBeat S5 và Sạc nhanh NovaCharge 65W (2 kiện). Có thể trả hàng: còn hạn đến 16/06/2026.",
+  "trace": [
+    {
+      "node": "supervisor",
+      "output": {
+        "status": "ok",
+        "needs_policy": false,
+        "needs_data": true,
+        "clarification_question": null
+      }
+    },
+    {
+      "node": "worker_2_data",
+      "tool_calls": [
+        {
+          "tool": "get_order_detail_by_order_id",
+          "args": {
+            "order_id": "2058"
+          }
+        }
+      ],
+      "output": {
+        "status": "ok",
+        "summary": "Đơn hàng 2058 hiện đang ở trạng thái 'delivered' (đã giao hàng thành công). Đơn hàng thuộc về khách hàng Võ Thanh Quân (C014), được đặt ngày 29/05/2026, đã thanh toán bằng thẻ tín dụng, hình thức vận chuyển standard qua Giao Hàng Nhanh. Đơn đã giao thành công vào ngày 01/06/2026 và vẫn còn trong thời gian hỗ trợ trả hàng (đến 16/06/2026).",
+        "facts": [
+          "Order ID: 2058",
+          "Trạng thái đơn hàng: delivered (đã giao)",
+          "Khách hàng: Võ Thanh Quân (C014)",
+          "Ngày tạo đơn: 2026-05-29T09:20",
+          "Ngày giao hàng: 2026-06-01T17:10",
+          "Phương thức thanh toán: credit_card - đã thanh toán",
+          "Đơn vị vận chuyển: Giao Hàng Nhanh, tracking VN2058450091",
+          "Tổng tiền hàng: 1,465,000₫, phí ship: 32,000₫, giảm giá: 150,000₫, tổng thanh toán: 1,347,000₫",
+          "Đơn hàng có 2 kiện (split order), 2 sản phẩm (Tai nghe AirBeat S5 và Sạc nhanh NovaCharge 65W)",
+          "Có thể trả hàng: Có (còn hạn đến 16/06/2026)"
+        ],
+        "missing_fields": [],
+        "not_found_entities": []
+      }
+    },
+    {
+      "node": "worker_3_response",
+      "output": "Answer: Đơn hàng 2058 hiện đang ở trạng thái **đã giao hàng thành công (delivered)**. Đơn hàng đã được giao đến khách hàng Võ Thanh Quân vào ngày 01/06/2026 và vẫn còn trong thời gian hỗ trợ trả hàng (đến 16/06/2026).\n\nEvidence:\n- Order data: Đơn hàng 2058 có trạng thái \"delivered\" (đã giao). Khách hàng: Võ Thanh Quân (C014). Ngày tạo đơn: 29/05/2026. Ngày giao hàng: 01/06/2026. Phương thức thanh toán: credit_card – đã thanh toán. Đơn vị vận chuyển: Giao Hàng Nhanh (tracking VN2058450091). Tổng thanh toán: 1,347,000₫. Sản phẩm: Tai nghe AirBeat S5 và Sạc nhanh NovaCharge 65W (2 kiện). Có thể trả hàng: còn hạn đến 16/06/2026."
+    }
+  ]
+}

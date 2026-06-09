@@ -1,0 +1,311 @@
+[
+  {
+    "question": "Chính sách hoàn trả hàng ra sao?",
+    "expected": [
+      "policy"
+    ],
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": false,
+      "clarification_question": null
+    },
+    "final_answer": "Answer: Chính sách hoàn trả hàng của chúng tôi được thiết kế để bảo vệ quyền lợi của khách hàng khi mua sắm. Cụ thể, bạn có thể yêu cầu trả hàng và hoàn tiền trong các trường hợp sau:\n\n- Sản phẩm giao sai, thiếu hàng, hàng bị lỗi, không đúng mô tả, nghi ngờ hàng giả.\n- Đổi ý trong phạm vi cho phép (nếu có quy định riêng cho từng loại sản phẩm).\n\nKhi nhận hàng, bạn nên kiểm tra kỹ thùng hàng, đặc biệt với sản phẩm giá trị cao nên quay video quá trình mở kiện. Nếu phát hiện vấn đề, hãy báo ngay cho bộ phận hỗ trợ. Lưu ý: việc kiểm tra chỉ dừng ở ngoại quan gói hàng trước khi xác nhận nhận; không bao gồm dùng thử, lắp đặt, kích hoạt hay sử dụng lâu dài.\n\nSau khi yêu cầu được chấp nhận, tiền hoàn sẽ được trả về ví nội bộ, tài khoản ngân hàng, thẻ thanh toán hoặc phương thức thanh toán gốc (nếu hạ tầng hỗ trợ). Thời gian nhận tiền thực tế phụ thuộc vào cổng thanh toán, ngân hàng phát hành, trạng thái đối soát và quá trình xác minh chứng từ của bộ phận vận hành.\n\nNếu bạn cần thêm chi tiết về từng điều kiện cụ thể hoặc có tình huống đặc biệt, vui lòng cung cấp thêm thông tin để chúng tôi hỗ trợ chính xác hơn.\n\nEvidence:\n- Policy: Chính sách hoàn trả hàng bao gồm các quy định về yêu cầu trả hàng/hoàn tiền (giao sai, thiếu, lỗi, không đúng mô tả, nghi ngờ hàng giả, đổi ý trong phạm vi cho phép), kiểm tra hàng khi nhận (kiểm tra ngoại quan, quay video mở kiện với hàng giá trị cao, báo ngay nếu có vấn đề), và quy trình hoàn tiền (về ví nội bộ, tài khoản ngân hàng, thẻ, phương thức gốc; thời gian phụ thuộc vào cổng thanh toán, ngân hàng, đối soát, xác minh chứng từ). (Trích từ các mục: 5. Chính sách đổi trả và hoàn tiền > 5.9. Hoàn tiền; 3. Thuật ngữ > 3.3. Yêu cầu trả hàng / hoàn tiền; 4. Chính sách giao hàng > 4.6. Kiểm hàng khi nhận)\n- Order data: Không có dữ liệu đơn hàng liên quan.",
+    "trace_file": "output_trace\\trace_0.json"
+  },
+  {
+    "question": "Giao hàng tiêu chuẩn thường mất bao lâu?",
+    "expected": [
+      "policy"
+    ],
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": false,
+      "clarification_question": null
+    },
+    "final_answer": "Status: not_found\nMessage: Hiện tại, thông tin về thời gian giao hàng tiêu chuẩn chưa được đề cập trong các tài liệu chính sách hiện có. Bạn vui lòng kiểm tra lại hoặc liên hệ bộ phận hỗ trợ để được giải đáp chi tiết hơn.",
+    "trace_file": "output_trace\\trace_1.json"
+  },
+  {
+    "question": "Khách có được kiểm hàng khi nhận không?",
+    "expected": [
+      "policy"
+    ],
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": false,
+      "clarification_question": null
+    },
+    "final_answer": "Answer: Dựa trên chính sách, khách hàng được phép kiểm tra ngoại quan gói hàng trước khi xác nhận nhận hàng. Khách được khuyến nghị kiểm tra tình trạng thùng hàng, quay video mở kiện đối với sản phẩm giá trị cao, và báo ngay trên ứng dụng nếu phát hiện vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm. Tuy nhiên, việc dùng thử sâu, lắp đặt, kích hoạt hoặc sử dụng lâu dài không thuộc phạm vi “kiểm hàng tại chỗ” theo chính sách mô phỏng.\n\nEvidence:\n- Policy: Khách được phép kiểm tra ngoại quan gói hàng trước khi xác nhận nhận. Khuyến nghị kiểm tra tình trạng thùng hàng, quay video với sản phẩm giá trị cao, báo ngay nếu có vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm. Việc dùng thử sâu, lắp đặt, kích hoạt không thuộc phạm vi kiểm hàng tại chỗ. (Citations: “Khách hàng được khuyến nghị: kiểm tra tình trạng thùng hàng khi nhận, quay video mở kiện đối với sản phẩm giá trị cao, báo ngay trên ứng dụng nếu phát hiện vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm.”; “Trong phạm vi nghiệp vụ mô phỏng cho lab: khách được phép kiểm tra ngoại quan gói hàng trước khi xác nhận nhận. việc dùng thử sâu, lắp đặt, kích hoạt hoặc sử dụng lâu dài không thuộc phạm vi 'kiểm hàng tại chỗ'.”)\n- Order data: Không có yêu cầu dữ liệu đơn hàng cụ thể cho câu hỏi này.",
+    "trace_file": "output_trace\\trace_2.json"
+  },
+  {
+    "question": "Voucher có được hoàn lại khi hủy đơn không?",
+    "expected": [
+      "policy"
+    ],
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": false,
+      "clarification_question": null
+    },
+    "final_answer": "Answer: Có, voucher có thể được hoàn lại khi hủy đơn, nhưng chỉ khi đáp ứng các điều kiện sau:\n- Voucher còn hiệu lực.\n- Voucher chưa vượt giới hạn sử dụng.\n- Toàn bộ đơn hàng hoặc toàn bộ phần sử dụng chung voucher đã bị hủy.\n- Voucher không thuộc nhóm chiến dịch bị loại trừ.\n\nCác trường hợp thường **không** được hoàn lại voucher khi hủy đơn:\n- Voucher số lượng giới hạn đã hết lượt.\n- Voucher livestream đã hết hiệu lực.\n- Voucher video / flash campaign hết lượt sử dụng.\n- Voucher phát hành cho sự kiện đặc biệt và có quy định không hoàn.\n\nLưu ý: Trong trường hợp trả hàng/hoàn tiền (không phải hủy đơn), chính sách hoàn voucher có thể khác (có thể được hoàn lại, cấp lại, hoặc không hoàn lại tùy điều kiện chiến dịch).\n\nNhư vậy, tùy thuộc vào loại voucher và điều kiện áp dụng, bạn có thể được hoàn lại voucher khi hủy đơn.\n\nEvidence:\n- Policy: Chính sách voucher và khuyến mãi > 6.5. Hoàn lại voucher khi đơn bị hủy (như đã trích dẫn).\n- Order data: Không có dữ liệu đơn hàng cụ thể, câu hỏi mang tính chính sách chung.",
+    "trace_file": "output_trace\\trace_3.json"
+  },
+  {
+    "question": "Các trường hợp nào thường không hỗ trợ trả hàng?",
+    "expected": [
+      "policy"
+    ],
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": false,
+      "clarification_question": null
+    },
+    "final_answer": "Answer: Theo chính sách đổi trả của chúng tôi, các trường hợp sau đây thường không được hỗ trợ trả hàng:\n\n- Sản phẩm tiêu dùng đã mở niêm phong và không còn khả năng bán lại.\n- Thực phẩm tươi sống hoặc hàng đông lạnh sau khi đã giao thành công.\n- Đồ lót, sản phẩm chăm sóc cá nhân, mỹ phẩm đã qua sử dụng.\n- Phần mềm, thẻ quà tặng điện tử, mã nạp điện tử.\n- Hàng đặt riêng, cá nhân hóa theo yêu cầu.\n- Sản phẩm bị hư hỏng do khách hàng sử dụng sai hướng dẫn.\n- Khách hàng gửi lại sai hàng, thiếu phụ kiện hoặc không đúng serial.\n\nTuy nhiên, ngay cả trong những trường hợp này, vẫn có thể được xem xét hoàn tiền một phần hoặc xử lý ngoại lệ nếu có quyết định từ bộ phận chăm sóc khách hàng. Để được hỗ trợ thêm, bạn vui lòng liên hệ với chúng tôi qua các kênh chăm sóc khách hàng chính thức.\n\nEvidence:\n- Policy: Theo chính sách đổi trả và hoàn tiền (mục 5.3), các trường hợp không hỗ trợ trả hàng bao gồm: sản phẩm tiêu dùng đã mở niêm phong và không còn khả năng bán lại; thực phẩm tươi sống hoặc hàng đông lạnh sau khi giao thành công; đồ lót, sản phẩm chăm sóc cá nhân, mỹ phẩm đã qua sử dụng; phần mềm, thẻ quà tặng điện tử, mã nạp điện tử; hàng đặt riêng, cá nhân hóa theo yêu cầu; sản phẩm bị hư hỏng do khách sử dụng sai hướng dẫn; khách gửi lại sai hàng, thiếu phụ kiện hoặc không đúng serial. Các trường hợp này vẫn có thể được hỗ trợ hoàn tiền một phần hoặc xử lý ngoại lệ nếu có quyết định từ bộ phận chăm sóc khách hàng. (Trích từ tài liệu chính sách)\n- Order data: Không có dữ liệu đơn hàng liên quan đến câu hỏi này.",
+    "trace_file": "output_trace\\trace_4.json"
+  },
+  {
+    "question": "Đơn hàng 1971 bao giờ được giao?",
+    "expected": [
+      "data"
+    ],
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Answer: Đơn hàng 1971 của bạn hiện đang trong quá trình vận chuyển (trạng thái in_transit) và đã đến trạm giao hàng cuối (Destination Delivery Station). Dự kiến đơn hàng sẽ được giao đến bạn vào ngày **2026-06-09**. Bạn vui lòng chú ý theo dõi để nhận hàng nhé!\n\nEvidence:\n- Policy: Không có thông tin chính sách liên quan.\n- Order data:\n  - Đơn hàng 1971 thuộc về khách hàng Nguyen Thu Anh (C001).\n  - Trạng thái đơn hàng: in_transit (đang vận chuyển).\n  - Thời gian giao hàng dự kiến: 2026-06-09.\n  - delivered_at chưa có giá trị (đơn hàng chưa được giao).\n  - Vị trí hiện tại: Destination Delivery Station (trạm giao hàng cuối).",
+    "trace_file": "output_trace\\trace_5.json"
+  },
+  {
+    "question": "Cho tôi xem danh sách đơn hàng của khách hàng C001",
+    "expected": [
+      "data"
+    ],
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Answer: Dưới đây là danh sách đơn hàng của khách hàng Nguyễn Thu Anh (mã C001):\n\n- **Đơn #1971**: Giày sneaker StreetGo (1.118.000₫) – Đang vận chuyển, thanh toán ví điện tử, dự kiến giao 09/06/2026.\n- **Đơn #1901**: Bình nước thể thao ActiveFlow 1L x2 (303.427₫) – Đã hoàn tất, thanh toán chuyển khoản, giao ngày 18/05/2026.\n- **Đơn #2160**: Mã quà tặng học trực tuyến SkillPass x3 (1.092.876₫) – Đang vận chuyển, thanh toán COD, dự kiến giao 24/02/2026.\n- **Đơn #2259**: Tai nghe Bluetooth AirBeat S5 x2 + Áo sơ mi linen UrbanForm x2 (2.161.638₫) – Đã hoàn tất, thanh toán chuyển khoản, giao ngày 04/02/2026.\n\nTổng số: **4 đơn hàng**, tổng chi tiêu: **4.675.941₫**. Khách hàng hiện là hạng **Gold**, còn **6/10** lượt sử dụng voucher trong tháng.\n\nEvidence:\n- Policy: Không áp dụng chính sách đặc biệt cho yêu cầu này.\n- Order data:\n  - Khách hàng C001: Nguyễn Thu Anh, giới tính Nữ, hạng Gold, tại Bình Thạnh, TP. Hồ Chí Minh.\n  - Tổng số đơn: 4, tổng chi tiêu: 4.675.941₫.\n  - Đơn #1971: 1.118.000₫, đang vận chuyển, e-wallet, dự kiến giao 09/06/2026.\n  - Đơn #1901: 303.427₫, đã hoàn tất, chuyển khoản, giao 18/05/2026.\n  - Đơn #2160: 1.092.876₫, đang vận chuyển, COD, dự kiến giao 24/02/2026.\n  - Đơn #2259: 2.161.638₫, đã hoàn tất, chuyển khoản, giao 04/02/2026.\n  - Khách hàng còn 6/10 lượt sử dụng voucher trong tháng.",
+    "trace_file": "output_trace\\trace_6.json"
+  },
+  {
+    "question": "Voucher của khách hàng C001 còn những mã nào dùng được?",
+    "expected": [
+      "data"
+    ],
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Answer: Khách hàng C001 (Nguyễn Thu Anh, hạng Gold, tài khoản active) hiện còn 1 voucher còn hiệu lực và có thể sử dụng được: mã **C001‑BDAY‑0626** (Voucher sinh nhật, giảm 50.000₫, đơn tối thiểu 399.000₫, hiệu lực từ 01/06/2026 đến 30/06/2026, còn 1 lần sử dụng, có thể stack với shop và shipping). Các voucher khác đã hết hạn hoặc đã dùng hết lượt, không còn mã nào khác dùng được vào thời điểm này.\n\nEvidence:\n- Policy: Không có dữ liệu chính sách liên quan.\n- Order data:\n  - Khách hàng C001: Nguyễn Thu Anh, giới tính nữ, hạng Gold, tài khoản active.\n  - Đã dùng 4 voucher trong tháng này, còn hạn mức 6 voucher.\n  - Voucher còn dùng được duy nhất: C001‑BDAY‑0626 (loại platform, giảm 50.000₫, đơn tối thiểu 399.000₫, hiệu lực 01/06/2026 – 30/06/2026, còn 1 lần sử dụng, có thể stack với shop và shipping).",
+    "trace_file": "output_trace\\trace_7.json"
+  },
+  {
+    "question": "Khách hàng C001 thuộc hạng gì và còn quota voucher bao nhiêu?",
+    "expected": [
+      "data"
+    ],
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Answer: Khách hàng C001 (Nguyen Thu Anh) thuộc hạng Gold. Quota voucher còn lại trong tháng này là 6 (tổng 10, đã sử dụng 4).\n\nEvidence:\n- Policy: Không có dữ liệu chính sách cần thiết.\n- Order data: Customer C001, tên Nguyen Thu Anh, hạng Gold. Quota voucher còn lại: 6, tối đa 10/tháng, đã dùng 4.",
+    "trace_file": "output_trace\\trace_8.json"
+  },
+  {
+    "question": "Đơn hàng 2058 đang ở trạng thái nào?",
+    "expected": [
+      "data"
+    ],
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Answer: Đơn hàng 2058 hiện đang ở trạng thái **đã giao hàng thành công (delivered)**. Đơn hàng đã được giao đến khách hàng Võ Thanh Quân vào ngày 01/06/2026 và vẫn còn trong thời gian hỗ trợ trả hàng (đến 16/06/2026).\n\nEvidence:\n- Order data: Đơn hàng 2058 có trạng thái \"delivered\" (đã giao). Khách hàng: Võ Thanh Quân (C014). Ngày tạo đơn: 29/05/2026. Ngày giao hàng: 01/06/2026. Phương thức thanh toán: credit_card – đã thanh toán. Đơn vị vận chuyển: Giao Hàng Nhanh (tracking VN2058450091). Tổng thanh toán: 1,347,000₫. Sản phẩm: Tai nghe AirBeat S5 và Sạc nhanh NovaCharge 65W (2 kiện). Có thể trả hàng: còn hạn đến 16/06/2026.",
+    "trace_file": "output_trace\\trace_9.json"
+  },
+  {
+    "question": "Đơn hàng 1971 có được hoàn trả không?",
+    "expected": [
+      "data",
+      "policy"
+    ],
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Answer: Đơn hàng 1971 hiện đang ở trạng thái \"in_transit\" (đang vận chuyển) và chưa được giao cho khách. Theo chính sách đổi trả, các đơn hàng chưa giao thành công thường chưa thể bắt đầu quy trình trả hàng thông thường, vì vậy đơn hàng này không được hoàn trả vào thời điểm hiện tại. Dữ liệu xác nhận trường `can_return_now = False` và chưa có thời hạn hoàn trả (`eligible_for_return_until = None`). Khách hàng có thể chờ sau khi nhận hàng (trạng thái \"delivered\" hoặc \"completed\") để thực hiện đổi trả nếu còn trong thời hạn cho phép.\n\nEvidence:\n- Policy: Chính sách đổi trả và hoàn tiền > 5.10: \"đơn chưa giao thành công thường chưa thể bắt đầu quy trình trả hàng thông thường; đơn `delivered` mới là trạng thái thường dùng để tính cửa sổ đổi trả; đơn `completed` vẫn có thể còn trong hạn trả hàng nếu chưa vượt `eligible_for_return_until`.\"\n- Order data: Đơn hàng 1971 có trạng thái 'in_transit' (đang vận chuyển); `can_return_now = False`; `eligible_for_return_until = None`; dự kiến giao ngày 2026-06-09.",
+    "trace_file": "output_trace\\trace_10.json"
+  },
+  {
+    "question": "Đơn hàng 2058 còn trong thời gian trả hàng không?",
+    "expected": [
+      "data",
+      "policy"
+    ],
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Answer: Đơn hàng 2058 hiện vẫn còn trong thời gian trả hàng. Theo dữ liệu đơn hàng, đơn hàng đã được giao thành công vào ngày 01/06/2026 và thời hạn trả hàng kéo dài đến ngày 16/06/2026. Cả hai sản phẩm trong đơn (Tai nghe Bluetooth AirBeat S5 và Sạc nhanh 65W NovaCharge) đều có thể trả lại trong vòng 15 ngày kể từ khi nhận hàng, do đó bạn hoàn toàn có thể thực hiện trả hàng ngay bây giờ.\n\nEvidence:\n- Policy: Chính sách được cung cấp không có quy định cụ thể về thời hạn trả hàng, nhưng có đề cập việc hoàn trả có thể phát sinh theo từng kiện hoặc từng sản phẩm. (Nguồn: 4. Chính sách giao hàng > 4.5. Tách đơn và giao nhiều kiện, 4.3. Thời gian giao hàng dự kiến, 4.1. Phương thức giao hàng)\n- Order data: Đơn hàng 2058 (khách hàng Võ Thanh Quân, C014) – trạng thái delivered; ngày giao 2026-06-01 17:10; thời hạn trả hàng (eligible_for_return_until) 2026-06-16; can_return_now: True; cả hai sản phẩm đều returnable: True, thời gian trả 15 ngày.",
+    "trace_file": "output_trace\\trace_11.json"
+  },
+  {
+    "question": "Đơn hàng 2058 nếu khách đổi ý thì có thể trả trong bao lâu?",
+    "expected": [
+      "data",
+      "policy"
+    ],
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Answer: Đơn hàng 2058 của bạn (khách hàng Võ Thanh Quân) đã được giao thành công vào ngày 01/06/2026. Nếu bạn đổi ý, thời hạn trả hàng được áp dụng là **15 ngày** kể từ ngày giao hàng. Thời hạn cuối cùng để gửi yêu cầu trả hàng là **ngày 16/06/2026**. Hiện tại, cả hai sản phẩm trong đơn đều đủ điều kiện và vẫn còn thời gian để trả lại.\n\nEvidence:\n- Policy: Chính sách đổi trả quy định thời hạn mặc định cho đơn hàng đã giao thành công (delivered/completed) là tối đa 15 ngày đối với đa số ngành hàng, và thời hạn này có thể được ghi đè bởi dữ liệu đơn hàng cụ thể (Nguồn: 5.1). Đơn hàng 2058 đã ở trạng thái 'delivered' nên đủ điều kiện để bắt đầu quy trình trả hàng (Nguồn: 5.10).\n- Order data: Dữ liệu đơn hàng 2058 của Võ Thanh Quân (C014) xác nhận đơn đã giao ngày 01/06/2026. Thời hạn trả hàng được thiết lập riêng là 15 ngày (return_window_days), kết thúc vào ngày 16/06/2026 (eligible_for_return_until). Trạng thái hiện tại cho thấy đơn vẫn có thể trả hàng (can_return_now: True).",
+    "trace_file": "output_trace\\trace_12.json"
+  },
+  {
+    "question": "Đơn hàng 1971 đang giao thì nên trả hàng hay từ chối nhận?",
+    "expected": [
+      "data",
+      "policy"
+    ],
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Answer: Dựa trên thông tin chính sách và dữ liệu đơn hàng, hiện tại đơn hàng 1971 đang trong quá trình giao (in_transit) nên chưa thể thực hiện trả hàng theo quy trình thông thường. Thay vào đó, bạn có thể từ chối nhận hàng khi nhân viên giao đến. Nếu bạn nhận hàng, bạn vẫn có quyền trả lại trong vòng 15 ngày kể từ ngày nhận. Vì vậy, trong tình huống hiện tại, bạn nên từ chối nhận hàng thay vì yêu cầu trả hàng.\n\nEvidence:\n- Policy:\n  * Đơn hàng đang giao (in_transit) chưa thể bắt đầu quy trình trả hàng thông thường. (Citation: 5. Chính sách đổi trả và hoàn tiền > 5.10. Quan hệ giữa trạng thái đơn hàng và quyền trả hàng)\n  * Đơn hàng in_transit có thể được hỗ trợ từ chối nhận hoặc hủy trong một số trường hợp, nhưng không xem là 'đã trả hàng'. (Citation: same)\n  * Trả hàng chỉ áp dụng sau khi đơn hàng đã giao thành công (delivered) hoặc hoàn thành (completed) còn hạn trả. (Citation: 4. Chính sách giao hàng > 4.5. Tách đơn và giao nhiều kiện)\n- Order data:\n  * Đơn hàng 1971 thuộc khách hàng Nguyễn Thu Anh (C001), trạng thái 'in_transit' (đang giao).\n  * Sản phẩm: Giày sneaker StreetGo (1.180.000₫), từ shop StyleLab Fashion, số lượng 1.\n  * Đã thanh toán qua ví điện tử (e-wallet), tổng thanh toán 1.118.000₫ (sau giảm giá 90.000₫ và free ship).\n  * Ước tính giao ngày 09/06/2026, hiện đang tại trạm giao hàng quận Bình Thạnh, TP.HCM.\n  * Hiện tại chưa thể yêu cầu trả hàng (can_return_now = False) vì đơn chưa được giao.\n  * Sản phẩm có thể trả lại trong vòng 15 ngày sau khi nhận hàng (returnable = True, return_window_days = 15).",
+    "trace_file": "output_trace\\trace_13.json"
+  },
+  {
+    "question": "Voucher của tôi còn dùng được không?",
+    "expected": [],
+    "actual_route": {
+      "status": "clarification_needed",
+      "needs_policy": true,
+      "needs_data": true,
+      "clarification_question": "Vui lòng cung cấp mã voucher của bạn để tôi có thể kiểm tra tính hợp lệ."
+    },
+    "final_answer": "Status: clarification_needed\nQuestion: Vui lòng cung cấp mã voucher của bạn để tôi có thể kiểm tra tính hợp lệ.",
+    "trace_file": "output_trace\\trace_14.json"
+  },
+  {
+    "question": "Đơn hàng của tôi có được hoàn trả không?",
+    "expected": [],
+    "actual_route": {
+      "status": "clarification_needed",
+      "needs_policy": false,
+      "needs_data": false,
+      "clarification_question": "Bạn có thể cung cấp mã đơn hàng của bạn không?"
+    },
+    "final_answer": "Status: clarification_needed\nQuestion: Bạn có thể cung cấp mã đơn hàng của bạn không?",
+    "trace_file": "output_trace\\trace_15.json"
+  },
+  {
+    "question": "Kiểm tra đơn hàng 9999 giúp tôi",
+    "expected": [
+      "data"
+    ],
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Status: not_found\nMessage: Không tìm thấy đơn hàng với ID 9999.",
+    "trace_file": "output_trace\\trace_16.json"
+  },
+  {
+    "question": "Cho tôi xem voucher của khách hàng C999",
+    "expected": [
+      "data"
+    ],
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Status: not_found\nMessage: Không tìm thấy thông tin khách hàng với mã C999.",
+    "trace_file": "output_trace\\trace_17.json"
+  },
+  {
+    "question": "Customer C014 có những đơn nào gần đây?",
+    "expected": [
+      "data"
+    ],
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Answer: Khách hàng Võ Thanh Quân (C014) hiện có tổng cộng 7 đơn hàng. Các đơn gần đây nhất bao gồm:\n- #2058 (29/05/2026, đã giao, 1.347.000₫) gồm tai nghe Bluetooth AirBeat S5 và sạc nhanh 65W NovaCharge.\n- #2230 (09/05/2026, đã đóng gói, 1.161.409₫) gồm giày sneaker StreetGo.\n- #2218 (30/04/2026, đã đóng gói, 287.214₫) gồm bộ hộp đựng thực phẩm LockFresh 10 món.\n- #2212 (20/03/2026, đang vận chuyển, 1.441.928₫) gồm serum DermaGlow 30ml×2 và mã quà tặng SkillPass×2.\n- #1914 (26/02/2026, hoàn tất, 303.751₫) gồm bình nước thể thao ActiveFlow 1L và hộp trái cây cắt sẵn FreshBox.\n- #2141 (21/02/2026, đã giao, 1.307.285₫) gồm sạc nhanh 65W NovaCharge×2, sổ tay FocusGrid×2 và hộp đựng thực phẩm LockFresh.\n- #2132 (08/02/2026, đang vận chuyển, 186.222₫) gồm sổ tay học tập FocusGrid×2.\n\nEvidence:\n- Policy: Không có chính sách liên quan đến câu hỏi này.\n- Order data: Khách hàng Võ Thanh Quân (C014), giới tính nữ, hạng Standard, ở Đống Đa, Hà Nội. Có 7 đơn hàng với các thông tin chi tiết như trên, được lấy từ dữ liệu đơn hàng.",
+    "trace_file": "output_trace\\trace_18.json"
+  },
+  {
+    "question": "Phương thức giao nhanh có thể bị chuyển sang giao tiêu chuẩn khi nào?",
+    "expected": [
+      "policy"
+    ],
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": false,
+      "clarification_question": null
+    },
+    "final_answer": "Answer: Phương thức giao nhanh có thể bị chuyển sang giao tiêu chuẩn trong các trường hợp sau:\n- Shop bàn giao hàng chậm.\n- Sản phẩm vượt ngưỡng kích thước hoặc khối lượng cho phép.\n- Phát sinh rủi ro vận hành từ đơn vị vận chuyển.\n\nEvidence:\n- Policy: \"Các đơn giao nhanh có thể bị chuyển sang giao tiêu chuẩn nếu: - shop bàn giao hàng chậm - sản phẩm vượt ngưỡng kích thước hoặc khối lượng cho phép - phát sinh rủi ro vận hành từ đơn vị vận chuyển.\"\n- Order data: (Không áp dụng, không cần dữ liệu đơn hàng)",
+    "trace_file": "output_trace\\trace_19.json"
+  },
+  {
+    "question": "Khách hàng C001 tối đa dùng bao nhiêu voucher mỗi tháng?",
+    "expected": [
+      "data"
+    ],
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Khách hàng C001 (Nguyen Thu Anh) có hạng thành viên **Gold**. Theo chính sách giới hạn voucher theo hạng, khách hàng hạng Gold được tối đa **10 voucher** mỗi tháng. Hiện tại trong tháng này, khách hàng đã sử dụng 4 voucher, do đó còn **6 voucher** có thể dùng thêm.\n\n**Evidence:**\n- **Policy:** Mục 6.4 – Giới hạn voucher theo hạng khách hàng quy định hạng Gold tối đa 10 voucher/tháng.\n- **Order/Customer data:** Thông tin khách hàng C001 (Gold) có trường `max_voucher_per_month = 10`; đã dùng 4 voucher trong tháng, còn 6 voucher có thể sử dụng.",
+    "trace_file": "output_trace\\trace_20.json"
+  },
+  {
+    "question": "Đơn hàng 2058 có liên quan gì đến cửa sổ trả hàng 15 ngày trong policy không?",
+    "expected": [
+      "data",
+      "policy"
+    ],
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Answer: Đơn hàng 2058 có liên quan trực tiếp đến cửa sổ trả hàng 15 ngày trong chính sách. Cụ thể, chính sách quy định thời hạn trả hàng mặc định là 15 ngày kể từ khi đơn hàng được giao thành công (Mục 5.1). Dữ liệu của đơn hàng 2058 cho thấy đơn đã được giao thành công vào ngày 01/06/2026 và cả hai sản phẩm (Tai nghe Bluetooth AirBeat S5 và Sạc nhanh 65W NovaCharge) đều có thời hạn trả hàng là 15 ngày (return_window_days = 15). Thời hạn được trả hàng (eligible_for_return_until) là ngày 16/06/2026. Hiện tại, đơn hàng vẫn đang trong thời gian hỗ trợ trả hàng (can_return_now = True, số lượng sản phẩm có thể trả là 2). Như vậy, đơn hàng 2058 nằm trong phạm vi áp dụng của cửa sổ trả hàng 15 ngày và khách hàng Võ Thanh Quân có quyền trả lại sản phẩm nếu muốn.\n\nEvidence:\n- Policy: Chính sách quy định cửa sổ trả hàng mặc định tối đa 15 ngày đối với đa số ngành hàng thông thường, được tính từ thời điểm đơn hàng cập nhật trạng thái giao hàng thành công (Mục 5.1). Thời hạn này có thể được ghi đè bởi dữ liệu cụ thể của đơn hàng hoặc sản phẩm (Mục 5.10).\n- Order data: Đơn hàng 2058 thuộc khách hàng Võ Thanh Quân (C014), đã giao thành công ngày 01/06/2026 (delivered_at: 2026-06-01T17:10). Cả hai sản phẩm đều có return_window_days = 15, eligible_for_return_until = 16/06/2026. Trạng thái hiện tại: can_return_now = True, returnable_items_count = 2. Ghi chú: \"Đơn đã giao thành công và vẫn còn trong thời gian hỗ trợ trả hàng.\"",
+    "trace_file": "output_trace\\trace_21.json"
+  }
+]
